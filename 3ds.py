@@ -6,7 +6,7 @@ app = FastAPI()
 
 @app.get("/view_structure", response_class=HTMLResponse)
 def view_structure():
-    # Get structure data from your API
+    
     pdb_url = "http://192.168.29.72:5602/design_structure?numpdb=5"
     pdb_data = requests.get(pdb_url).text
 
@@ -31,3 +31,4 @@ def view_structure():
     </html>
     """
     return HTMLResponse(content=html_content)
+
